@@ -1,2 +1,10 @@
+#!/usr/bin/python
+
 def main() -> None:
-    print("Hello from ejtw!")
+  while True:
+    try:
+      line = input()
+      if line.strip() == "Are you there?":
+        print("Yes")
+    except EOFError:
+      break

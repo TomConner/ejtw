@@ -1,7 +1,7 @@
 [project]
 name = "ejtw"
 version = "0.1.0"
-description = "Add your description here"
+description = "watch my terminal, help me out"
 readme = "README.md"
 authors = [
     { name = "Tom Conner", email = "tom@tomconner.dev" }
